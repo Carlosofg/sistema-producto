@@ -1,0 +1,21 @@
+# depslib dependency file v1.0
+1761699792 source:c:\users\carlo\onedrive\escritorio\proyectos terminados\sistema-producto\sistema-producto\funciones.cpp
+	<iostream>
+	<string>
+	<cstring>
+	<cctype>
+	"FUNCIONES_H.h"
+
+1761699756 c:\users\carlo\onedrive\escritorio\proyectos terminados\sistema-producto\sistema-producto\funciones_h.h
+	<iostream>
+	<string>
+	<cstring>
+	<cctype>
+
+1761700560 source:c:\users\carlo\onedrive\escritorio\proyectos terminados\sistema-producto\sistema-producto\main.cpp
+	<iostream>
+	<string>
+	<cstring>
+	<cctype>
+	"FUNCIONES_H.h"
+
